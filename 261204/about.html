@@ -13,8 +13,9 @@
         <a href="index.html" class="header__logo">ひだまりパン</a>
 
         <nav class="nav" aria-label="メインナビゲーション">
-            <a href="index.html#bread" class="nav__link">パン</a>
-            <a href="#price" class="nav__link nav__link--current">料金</a>
+            <a href="index.html" class="nav__link">トップ</a>
+            <a href="index.html#bread" class="nav__link">人気のパン</a>
+            <a href="about.html" class="nav__link nav__link--current">お店について</a>
             <a href="index.html#contact" class="nav__button">ご予約</a>
         </nav>
     </header>
@@ -26,37 +27,26 @@
                 ひだまりパンは、2019年に開いた小さなパン屋です。国産の小麦と、自家製の酵母を使っています。
             </p>
         </section>
-
         <section class="price" id="price">
             <h2 class="price__title">パン教室の料金</h2>
 
-            <div class="price__table-wrap">
-                <table class="price__table">
-                    <thead>
-                        <tr>
-                            <th>コース</th>
-                            <th>内容</th>
-                            <th>料金</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>基本コース</td>
-                            <td>定番のロールパンや食パンを作ります（約2.5時間）</td>
-                            <td>¥3,500</td>
-                        </tr>
-                        <tr>
-                            <td>季節のパンコース</td>
-                            <td>旬の食材を使ったアレンジパンを作ります（約3時間）</td>
-                            <td>¥4,200</td>
-                        </tr>
-                        <tr>
-                            <td>親子パン教室</td>
-                            <td>お子さまと一緒に楽しく作れる体験コース（約2時間）</td>
-                            <td>¥3,000</td>
-                        </tr>
-                    </tbody>
-                </table>
+            <div class="price__list">
+                <p class="price__item">
+                    <span class="price__label">体験レッスン1回</span>
+                    <span class="price__amount">¥2,000</span>
+                </p>
+                <p class="price__item">
+                    <span class="price__label">ベーシック1回</span>
+                    <span class="price__amount">¥7,200</span>
+                </p>
+                <p class="price__item">
+                    <span class="price__label">親子レッスン1回</span>
+                    <span class="price__amount">¥3,000</span>
+                </p>
+                <p class="price__item">
+                    <span class="price__label">マンスリー（月4回）</span>
+                    <span class="price__amount">¥6,800</span>
+                </p>
             </div>
         </section>
 
@@ -66,28 +56,33 @@
             <div class="staff__list">
                 <article class="staff__card">
                     <div class="staff__circle" aria-hidden="true">
-                        <span class="staff__initial">山</span>
+                        <span class="staff__initial">小</span>
                     </div>
-                    <h3 class="staff__name">山田 陽子</h3>
-                    <p class="staff__role">店主・パン職人</p>
-                    <p class="staff__bio">
-                        国産小麦の風味を生かした、毎日食べたくなるやさしいパン作りを大切にしています。
-                    </p>
+
+                    <div class="staff__content">
+                        <h3 class="staff__name">小川 ひなた</h3>
+                        <p class="staff__role">店主・パン職人</p>
+                        <p class="staff__bio">
+                            パン屋で10年修業して、このお店を開きました。
+                        </p>
+                    </div>
                 </article>
 
                 <article class="staff__card">
                     <div class="staff__circle" aria-hidden="true">
-                        <span class="staff__initial">佐</span>
+                        <span class="staff__initial">石</span>
                     </div>
-                    <h3 class="staff__name">佐藤 健太</h3>
-                    <p class="staff__role">パン職人・教室講師</p>
-                    <p class="staff__bio">
-                        自家製酵母の管理とパン教室を担当。初めての方でも楽しく焼けるよう丁寧にお伝えします。
-                    </p>
+
+                    <div class="staff__content">
+                        <h3 class="staff__name">石井 そら</h3>
+                        <p class="staff__role">パン教室の先生</p>
+                        <p class="staff__bio">
+                            はじめての人にも、わかりやすく教えます。
+                        </p>
+                    </div>
                 </article>
             </div>
         </section>
-
         <section class="access" id="access">
             <h2 class="access__title">アクセス</h2>
 
@@ -110,10 +105,6 @@
                             <th>定休日</th>
                             <td>月曜定休</td>
                         </tr>
-                        <tr>
-                            <th>電話番号</th>
-                            <td>03-1234-5678</td>
-                        </tr>
                     </tbody>
                 </table>
             </div>
@@ -124,14 +115,12 @@
         <div class="footer__content">
             <div class="footer__shop">
                 <p class="footer__logo">ひだまりパン</p>
-                <p class="footer__address">東京都ひだまり市1-2-3</p>
-                <p class="footer__station">ひだまり駅 東口から徒歩2分</p>
             </div>
 
             <div class="footer__hours">
-                <h2 class="footer__heading">営業時間・定休日・電話</h2>
-                <p class="footer__text">営業時間 7:00〜18:00（月曜定休）</p>
-                <p class="footer__text">電話 03-1234-5678</p>
+                <p class="footer__text">東京都ひだまり市1-2-3</p>
+                <p class="footer__text">ひだまり駅 東口から徒歩2分</p>
+                <p class="footer__text">営業時間: 7:00〜18:00（月曜定休）</p>
             </div>
 
             <div class="footer__links">
